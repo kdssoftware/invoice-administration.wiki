@@ -32,7 +32,7 @@
    While you are in Git bash, type these commands:
 
    ```
-   npm install -g express jade mongodb mongoose forever forever-monitor node-windows chartjs --save
+   npm install -g express jade mongodb mongoose node-windows chartjs --save
    ```
    ```
    npm link node-windows
