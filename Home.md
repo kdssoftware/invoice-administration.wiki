@@ -24,7 +24,7 @@
    and use this command
 
    ```
-   git clone https://github.com/snakehead007/simple-invoice-administration.git
+   git clone http://github.com/snakehead007/simple-invoice-administration.git
    ```
 
 4.install npm packages
