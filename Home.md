@@ -4,17 +4,17 @@
 
 1. Install all the needed programs
 
-Download and install [NodeJS](https://nodejs.org/en/download/)
+   Download and install [NodeJS](https://nodejs.org/en/download/)
 
-Download and install [MongoDB Compass](https://www.mongodb.com/download-center/community)
+   Download and install [MongoDB Compass](https://www.mongodb.com/download-center/community)
 
-Download and install [Git](https://git-scm.com/downloads)
+   Download and install [Git](https://git-scm.com/downloads)
 
 2. Create a empty database
 
-Open Mongodb Compass and create a new empty database on the default port "27017"
+   Open Mongodb Compass and create a new empty database on the default port "27017"
 
-Take a look in the the [Getting started](https://docs.mongodb.com/manual/tutorial/getting-started/), at the tab MongoDB Compass. for more information
+   Take a look in the the [Getting started](https://docs.mongodb.com/manual/tutorial/getting-started/), at the tab MongoDB Compass. for more information
 
 3. Clone the repository
 
