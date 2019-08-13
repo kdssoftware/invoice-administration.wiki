@@ -18,32 +18,34 @@
 
 3. Clone the repository
 
-Open file explorer and choose where you want the program to be installed.
+   Open file explorer and choose where you want the program to be installed.
 
-Right click > git bash here... 
- and use the command
+   Right click > git bash here... 
+   and use this command
 
-```
-git clone https://github.com/snakehead007/simple-invoice-administration.git
-```
+   ```
+   git clone https://github.com/snakehead007/simple-invoice-administration.git
+   ```
 
 4.install npm packages
 
-While you are in Git bash, type these commands:
+   While you are in Git bash, type these commands:
 
-```
-npm install -g express jade mongodb mongoose forever forever-monitor node-windows chartjs --save
-npm link node-windows
-```
+   ```
+   npm install -g express jade mongodb mongoose forever forever-monitor node-windows chartjs --save
+   ```
+   ```
+   npm link node-windows
+   ```
 
 5. You are done!
 
-Open the program using the "start.bat" file.
+   Open the program using the "start.bat" file.
 
-You can make a desktop link, if that will be easier.
+   You can make a desktop link, if that will be easier.
 
-If you cloned the repository, the file will automatically update everytime its started.
+   If you cloned the repository, the file will automatically update everytime its started.
 
 
-thanks for using my software!
+   thanks for using my software!
 
