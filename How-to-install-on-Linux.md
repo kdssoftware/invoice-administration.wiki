@@ -12,9 +12,7 @@
    
    Find a spot where the program will be installed then clone the repository using this command:
 
-   ```
-   git clone http://github.com/snakehead007/simple-invoice-administration.git
-   ```
+   ```git clone http://github.com/snakehead007/simple-invoice-administration.git```
 
 4.install npm packages
 
