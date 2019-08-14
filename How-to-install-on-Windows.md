@@ -1,48 +1,42 @@
 ### How to install on Windows?
 
-1. Install all the needed programs
+##### 1. Install all the needed programs
 
-   Download and install [NodeJS](https://nodejs.org/en/download/)
+Download and install [NodeJS](https://nodejs.org/en/download/)
 
-   Download and install [MongoDB Compass](https://www.mongodb.com/download-center/community)
+Download and install [MongoDB Compass](https://www.mongodb.com/download-center/community)
 
-   Download and install [Git](https://git-scm.com/downloads)
+Download and install [Git](https://git-scm.com/downloads)
 
-2. Create a empty database
+##### 2. Create a empty database
 
-   Open Mongodb Compass and create a new empty database on the default port "27017"
+Open Mongodb Compass and create a new empty database on the default port "27017"
 
-   Take a look in the the [Getting started](https://docs.mongodb.com/manual/tutorial/getting-started/), at the tab MongoDB Compass. for more information
+Take a look in the the [Getting started](https://docs.mongodb.com/manual/tutorial/getting-started/), at the tab MongoDB Compass. for more information
 
-3. Clone the repository
+##### 3. Clone the repository
 
-   Open file explorer and choose where you want the program to be installed.
+Open file explorer and choose where you want the program to be installed.
 
-   Right click > git bash here... 
-   and use this command
+Right click > git bash here... 
+and use this command
 
-   ```
-   git clone http://github.com/snakehead007/simple-invoice-administration.git
-   ```
+```git clone http://github.com/snakehead007/simple-invoice-administration.git```
 
-4.install npm packages
+##### 4.install npm packages
 
-   While you are in Git bash, type these commands:
+While you are in Git bash, type these commands:
 
-   ```
-   npm install -g express jade mongodb mongoose node-windows chartjs --save
-   ```
-   ```
-   npm link node-windows
-   ```
+```npm install -g express jade mongodb mongoose node-windows chartjs --save```
+```npm link node-windows```
 
-5. You are done!
+##### 5. You are done!
 
-   Open the program using the "start.bat" file.
+Open the program using the "start.bat" file.
 
-   You can make a desktop link, if that will be easier.
+You can make a desktop link, if that will be easier.
 
-   If you cloned the repository, the file will automatically update everytime its started.
+If you cloned the repository, the file will automatically update everytime its started.
 
 
-   thanks for using my software!
+thanks for using my software!
