@@ -26,7 +26,7 @@ To start the program you can either use the script or mannually.
    
 * If you want to use the script use:
    
-   ```bash ./_linuxstart.bash```
+   ```bash ./start.bash```
    
    for more info at the script check the decicated wiki page for it.
  
