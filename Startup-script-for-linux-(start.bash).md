@@ -2,19 +2,19 @@
 
 To start the script normally:
 
-´´´bash start.bash´´´
+```bash start.bash```
 
 To start the script with quietly:
 
-´´´bash start.bash -q´´´
+```bash start.bash -q```
 
 To start the script so that monodb will never restart only node:
 
-´´´bash start.bash -n´´´
+```bash start.bash -n```
 
 You can also combine the options, for example:
 
-´´´bash start.bash -q -n´´´
+```bash start.bash -q -n```
 
 ##### The help message of the script 
 ```
