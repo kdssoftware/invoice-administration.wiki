@@ -14,9 +14,6 @@ Open Mongodb Compass and create a new empty database on the default port "27017"
 
 Take a look in the the [Getting started](https://docs.mongodb.com/manual/tutorial/getting-started/), at the tab MongoDB Compass. for more information
 
-
-If this guide is missing something or isn't explained properly create an issue in the repository and will work on it.
-
 ##### 3. Clone the repository
 
 Open file explorer and choose where you want the program to be installed.
@@ -42,5 +39,8 @@ You can make a desktop link, if that will be easier.
 
 If you cloned the repository, the file will automatically update everytime its started.
 
-
 thanks for using my software!
+
+
+
+If this guide is missing something or isn't explained properly create an issue in the repository and will work on it.
