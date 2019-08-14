@@ -7,3 +7,5 @@
 ### Other guides
 
 [Startup script for linux (start.bash)](https://github.com/snakehead007/simple-invoice-administration/wiki/Startup-script-for-linux-(start.bash))
+
+[npm package list and explanations](https://github.com/snakehead007/simple-invoice-administration/wiki/Npm-package-list)
