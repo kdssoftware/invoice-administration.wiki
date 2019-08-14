@@ -20,9 +20,7 @@
 
    Install all the npm package that are needed for the program using this command:
 
-   ```
-   npm install -g express jade mongodb mongoose chartjs --save
-   ```
+   ```npm install -g express jade mongodb mongoose chartjs --save```
 
 5. You are done!
    
@@ -30,7 +28,7 @@
    
    * If you want to use the script use:
    
-   ´´´bash ./_linuxstart.bash´´´
+   ```bash ./_linuxstart.bash```
    
    for more info at the script check the decicated wiki page for it.
  
