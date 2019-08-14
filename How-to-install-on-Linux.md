@@ -1,36 +1,36 @@
 ### How to install on Linux?
 
-1. Install all the needed programs
+##### 1. Install all the needed programs
 
-   Download and install [NodeJS](https://nodejs.org/en/download/package-manager/)
+Download and install [NodeJS](https://nodejs.org/en/download/package-manager/)
 
-   Guide to install [MongoDB](https://docs.mongodb.com/manual/administration/install-on-linux/)
+Guide to install [MongoDB](https://docs.mongodb.com/manual/administration/install-on-linux/)
    
-   Install git if you haven't ```sudo apt-get install git```
+Install git if you haven't ```sudo apt-get install git```
 
-3. Clone the repository
+##### 3. Clone the repository
    
-   Find a spot where the program will be installed then clone the repository using this command:
+Find a spot where the program will be installed then clone the repository using this command:
 
-   ```git clone http://github.com/snakehead007/simple-invoice-administration.git```
+```git clone http://github.com/snakehead007/simple-invoice-administration.git```
 
-4.install npm packages
+##### 4.install npm packages
 
-   Install all the npm package that are needed for the program using this command:
+Install all the npm package that are needed for the program using this command:
 
-   ```npm install -g express jade mongodb mongoose chartjs --save```
+```npm install -g express jade mongodb mongoose chartjs --save```
 
-5. You are done!
+##### 5. You are done!
    
-   To start the program you can either use the script or mannually.
+To start the program you can either use the script or mannually.
    
-   * If you want to use the script use:
+* If you want to use the script use:
    
    ```bash ./_linuxstart.bash```
    
    for more info at the script check the decicated wiki page for it.
  
-   * If you want to do it manually:
+* If you want to do it manually:
    
    Start up mongodb on the default port "27017" by using
    
@@ -44,7 +44,7 @@
    
    ```node .```
 
-  Now the program is online and ready to be used
+Now the program is online and ready to be used
 
-  thanks for using my software!
+thanks for using my software!
 
