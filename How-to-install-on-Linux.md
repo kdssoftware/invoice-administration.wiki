@@ -35,11 +35,17 @@
    for more info at the script check the decicated wiki page for it.
  
    * If you want to do it manually:
+   
    Start up mongodb on the default port "27017" by using
+   
    ```mongod```
+   
    when it says you dont have the premission check the '/data/db' files ownages, you can change its user by:
+   
    ```sudo chown [USER]:[GROUP] -r ``` 
+   
    After mongodb is up, start Nodejs:
+   
    ```node .```
 
   Now the program is online and ready to be used
