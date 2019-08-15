@@ -27,7 +27,7 @@ and use this command
 
 While you are in Git bash, type these commands:
 
-```npm install -g express jade mongodb mongoose node-windows chartjs --save```
+```npm install -g express jade mongodb mongoose node-windows chartjs express-fileupload image-to-base64 multer--save```
 
 ```npm link node-windows```
 
