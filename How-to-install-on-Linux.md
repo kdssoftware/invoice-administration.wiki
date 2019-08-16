@@ -18,7 +18,7 @@ Find a spot where the program will be installed then clone the repository using 
 
 Install all the npm package that are needed for the program using this command:
 
-```npm install -g express jade mongodb mongoose chartjs express-fileupload image-to-base64 multer--save```
+```npm install -g express jade mongodb mongoose chartjs express-fileupload image-to-base64 --save```
 
 ##### 5. You are done!
    
