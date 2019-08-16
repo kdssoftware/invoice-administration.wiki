@@ -31,11 +31,15 @@ While you are in Git bash, type these commands:
 
 ```npm link node-windows```
 
+```node win-install.js```
+
 ##### 5. You are done!
 
-Open the program using the "start.bat" file.
+Now the program is a installed as service on your Windows pc. 
 
-You can make a desktop link, if that will be easier.
+To edit its behavior check the "services manager".
+
+To uninstall use command ```node win-uninstall.js```
 
 If you cloned the repository, the file will automatically update everytime its started.
 
