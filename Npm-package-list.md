@@ -27,9 +27,4 @@ Easy way to generate an image to base64 makeing use of a path or url.
 ## Mandatory (for windows only)
 
 #### [node-windows](https://www.npmjs.com/package/node-windows)
-A tool to create the server startup as a .exe file
-
-## Optional packages
-
-#### [nodemon](https://www.npmjs.com/package/nodemon)
-A tool that helps develop node.js based applications by automatically restarting the node application when file changes in the directory are detected.
+A tool to create the server startup as a service program
