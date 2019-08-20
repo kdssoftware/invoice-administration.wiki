@@ -1,6 +1,7 @@
 
 npm package list and explanations
 --
+## Mandatory packages
 
 #### [express](https://www.npmjs.com/package/express)
 handles the application’s endpoints (URIs) to respond to its client request
@@ -23,5 +24,12 @@ Simple express middleware for uploading files
 #### [image-to-base64](https://www.npmjs.com/package/image-to-base64)
 Easy way to generate an image to base64 makeing use of a path or url.
 
+## Mandatory (for windows only)
+
 #### [node-windows](https://www.npmjs.com/package/node-windows)
 A tool to create the server startup as a .exe file
+
+## Optional packages
+
+#### [nodemon](https://www.npmjs.com/package/nodemon)
+A tool that helps develop node.js based applications by automatically restarting the node application when file changes in the directory are detected.
