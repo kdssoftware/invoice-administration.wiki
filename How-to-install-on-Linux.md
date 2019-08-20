@@ -28,7 +28,9 @@ To start the program you can either use the script or mannually.
    
    ```bash ./start.bash```
    
-   for more info at the script check the decicated wiki page for it.
+   For more info at the script check the decicated wiki page for it.
+
+   You'll need the ```nodemon``` package installed too, in order to use the script.
  
 * If you want to do it manually:
    
