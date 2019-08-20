@@ -25,13 +25,7 @@ and use this command
 
 ##### 4.install npm packages
 
-While you are in Git bash, type these commands:
-
-```npm install -g express jade mongodb mongoose node-windows chartjs express-fileupload image-to-base64 --save```
-
-```npm link node-windows```
-
-```node win-install.js```
+To install the packages and the server you need to execute the file 'install.bat'
 
 ##### 5. You are done!
 
