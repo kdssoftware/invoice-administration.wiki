@@ -1,13 +1,3 @@
-##### Install extra package
-
-This script makes the use of 'nodemon'.
-
-To use this script you'll need to install the package by typing this command:
-
-```npm i -g --save nodemon```
-
-(Later on in development the default use will be node, but currenlty this is the better option)
-
 ##### How to use the script
 
 To start the script normally:
