@@ -28,7 +28,7 @@ To start the program you can either use the script or mannually.
    
 * If you want to use the script use:
    
-(when location of the terminal is the root folder of the project)
+   (when location of the terminal is the root folder of the project)
 
    ```bash ./install/linux/start.bash```
    
