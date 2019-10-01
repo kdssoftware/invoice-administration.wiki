@@ -16,9 +16,11 @@ Find a spot where the program will be installed then clone the repository using 
 
 ##### 4.install npm packages
 
-Install all the npm package that are needed for the program using this command:
+Install all the npm package that are needed for the program using this (script) command:
 
-```npm install -g express jade mongodb mongoose chartjs express-fileupload image-to-base64 --save```
+(when location of the terminal is the root folder of the project)
+
+```bash ./install/linux/install.bash```
 
 ##### 5. You are done!
    
@@ -26,7 +28,9 @@ To start the program you can either use the script or mannually.
    
 * If you want to use the script use:
    
-   ```bash ./start.bash```
+(when location of the terminal is the root folder of the project)
+
+   ```bash ./install/linux/start.bash```
    
    For more info at the script check the decicated wiki page for it.
  
