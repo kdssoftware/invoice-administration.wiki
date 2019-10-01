@@ -25,7 +25,11 @@ and use this command
 
 ##### 4.install npm packages
 
-To install the packages and the server you need to execute the file 'install.bat'
+To install the packages and the server you need to execute the file.
+
+```install.bat```
+
+At location [project folder]\install\windows\install.bat
 
 ##### 5. You are done!
 
@@ -33,7 +37,12 @@ Now the program is a installed as service on your Windows pc.
 
 To edit its behavior check the "services manager".
 
-To uninstall use command ```node win-uninstall.js```
+
+* To uninstall the program exectute file 
+
+  ```uninstall.bat```
+
+  At location [project folder]\install\windows\install.bat
 
 If you cloned the repository, the file will automatically update everytime its started.
 
