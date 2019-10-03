@@ -8,6 +8,8 @@ Download and install [MongoDB Compass](https://www.mongodb.com/download-center/c
 
 Download and install [Git](https://git-scm.com/downloads)
 
+(In the near future these Installation will no longer be necessary)
+
 ##### 2. Create a empty database
 
 Open Mongodb Compass and create a new empty database on the default port "27017"
