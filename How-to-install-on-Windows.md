@@ -39,7 +39,7 @@ To edit its behavior check the "services manager".
 
   At location [project folder]\install\windows\
 
-* To update the program execute file `update.cmd`
+* To update the program execute file `update.cmd` (run as administrator)
 
   At location [project folder]\install\windows\
 
