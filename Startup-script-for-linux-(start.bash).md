@@ -35,4 +35,3 @@ options:
 without flags	:	restarts mongodb and node every restart
 ```
 
-If this guide is missing something or isn't explained properly create an issue in the repository and will work on it.
