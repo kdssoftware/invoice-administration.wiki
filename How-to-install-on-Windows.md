@@ -44,7 +44,3 @@ To edit its behavior check the "services manager".
   At location [project folder]\install\windows\
 
 ##### the default password is "password", you can always change this.
-
-thanks for using my software!
-
-If this guide is missing something or isn't explained properly create an issue in the repository and will work on it.
