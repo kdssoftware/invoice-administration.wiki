@@ -6,7 +6,7 @@ npm package list and explanations
 #### [express](https://www.npmjs.com/package/express)
 handles the application’s endpoints (URIs) to respond to its client request
 
-#### [jade](https://www.npmjs.com/package/jade)
+#### [pug](https://www.npmjs.com/package/pug)
 A terse language for writing HTML, supports dynamic sites
 
 #### [mongodb](https://www.npmjs.com/package/mongodb)
