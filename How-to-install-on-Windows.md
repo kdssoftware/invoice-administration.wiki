@@ -2,8 +2,6 @@
 
 ##### 1. Install all the needed programs
 
-Download and install [NodeJS](https://nodejs.org/en/download/)
-
 Download and install [MongoDB Compass](https://www.mongodb.com/download-center/community)
 
 Download and install [Git](https://git-scm.com/downloads)
@@ -25,13 +23,11 @@ and use this command
 
 ```git clone http://github.com/snakehead007/simple-invoice-administration.git```
 
-##### 4.install npm packages
+##### 4.install the program
 
-To install the packages and the server you need to execute the file.
+Execute file `install.cmd` and drink some coffee while you wait, this can take a while.
 
-```install.bat```
-
-At location [project folder]\install\windows\install.bat
+At location [project folder]\install\windows\
 
 ##### 5. You are done!
 
@@ -39,14 +35,13 @@ Now the program is a installed as service on your Windows pc.
 
 To edit its behavior check the "services manager".
 
+* To uninstall the program exectute file `uninstall.cmd`
 
-* To uninstall the program exectute file 
+  At location [project folder]\install\windows\
 
-  ```uninstall.bat```
+* To update the program execute file `update.cmd`
 
-  At location [project folder]\install\windows\install.bat
-
-If you cloned the repository, the file will automatically update everytime its started.
+  At location [project folder]\install\windows\
 
 ##### the default password is "password", you can always change this.
 
