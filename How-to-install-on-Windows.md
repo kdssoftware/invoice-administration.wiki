@@ -1,46 +1,24 @@
 ### How to install on Windows?
 
-##### 1. Install all the needed programs
+##### 1. Docker
 
-Download and install [MongoDB Compass](https://www.mongodb.com/download-center/community)
-
-Download and install [Git](https://git-scm.com/downloads)
-
-(In the near future these Installation will no longer be necessary)
-
-##### 2. Create a empty database
-
-Open Mongodb Compass and create a new empty database on the default port "27017"
-
-Take a look in the the [Getting started](https://docs.mongodb.com/manual/tutorial/getting-started/), at the tab MongoDB Compass. for more information
+Download (Docker)[https://hub.docker.com/editions/community/docker-ce-desktop-windows]
 
 ##### 3. Clone the repository
 
-Open file explorer and choose where you want the program to be installed.
+startup docker (`docker`) and clone the repo:
 
-Right click > git bash here... 
-and use this command
+```git clone https://github.com/snakehead007/invoice-administration.git```
 
-```git clone http://github.com/snakehead007/simple-invoice-administration.git```
+##### 4.build and run!
 
-##### 4.install the program
-
-Execute file `install.cmd` and drink some coffee while you wait, this can take a while.
-
-At location [project folder]\install\windows\
+still inside docker
+```cd invoice-administration && sudo docker-compose up --build```
 
 ##### 5. You are done!
 
-Now the program is a installed as service on your Windows pc. 
-
-To edit its behavior check the "services manager".
-
-* To uninstall the program exectute file `uninstall.cmd`
-
-  At location [project folder]\install\windows\
-
-* To update the program execute file `update.cmd` (run as administrator)
-
-  At location [project folder]\install\windows\
+Now the program is online and ready to be used, check 
 
 ##### the default password is "password", you can always change this.
+
+
