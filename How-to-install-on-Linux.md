@@ -2,7 +2,7 @@
 
 ##### 1. Docker
 
-Download (Docker)[https://hub.docker.com/?overlay=onboarding]
+Download [Docker](https://hub.docker.com/?overlay=onboarding)
 
 ##### 3. Clone the repository
 
