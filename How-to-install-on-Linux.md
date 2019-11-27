@@ -2,7 +2,9 @@
 
 ##### 1. Docker
 
-Download [Docker](https://hub.docker.com/?overlay=onboarding)
+Install Docker trough your favorite packet manager (pacman, apt, rpm, yum, dpkg).
+
+or Download [Docker](https://hub.docker.com/search/?type=edition&offering=community) from your linux OS.
 
 ##### 3. Clone the repository
 
