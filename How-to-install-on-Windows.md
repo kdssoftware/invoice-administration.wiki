@@ -2,7 +2,7 @@
 
 ##### 1. Docker
 
-Download (Docker)[https://hub.docker.com/editions/community/docker-ce-desktop-windows]
+Download [Docker](https://hub.docker.com/editions/community/docker-ce-desktop-windows)
 
 ##### 3. Clone the repository
 
